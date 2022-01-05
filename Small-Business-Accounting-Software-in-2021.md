@@ -30,3 +30,4 @@ Payroll
 Tax management
 
 RealBooks' affordability is perhaps the most tempting feature, especially for small company owners on a budget. There's no doubting that at ₹500 a month or ₹5000 if you buy for a year in advance, it's a low-cost alternative to deploying a comprehensive ERP strategy. RealBooks is popular among non-accountants since it is straightforward and easy to use. Surprisingly, it appeals to economists for much the same reasons. If public perception is anything to go by, there aren't many critics online, and the programme has been covered positively in PC Mag and The Telegraph's Indian edition. Definitely a candidate for the finest accounting software with GST for small businesses that you're looking for.
+
